@@ -4,30 +4,28 @@ const express = require("express");
 const cors = require("cors");
 const { getCategoryProjects, getMetrics } = require("./data");
 
+// La API es pública: no agregar aquí precios (quote) ni datos financieros.
 function publicProject({ project }) {
-  const { title, client, category, status, badge, progress, nextStep, quote } = project;
-  return { title, client, category, status, badge, progress, nextStep, quote };
+  const { title, client, category, status, badge, progress, nextStep } = project;
+  return { title, client, category, status, badge, progress, nextStep };
 }
 
 function startServer(port) {
   const app = express();
   app.use(cors());
 
-  // "metrics"/"projects" son solo de la categoría "cdp" (el negocio). "playa"
-  // se expone aparte, sin mezclarse en esas métricas, para la sección
-  // personal del dashboard — a pedido explícito del dueño de los datos.
+  // Solo la categoría "cdp": los proyectos personales de "playa" no se publican.
   app.get("/api/dashboard", (_req, res) => {
     res.json({
       metrics: getMetrics("cdp"),
       projects: getCategoryProjects("cdp").map(publicProject),
-      playa: getCategoryProjects("playa").map(publicProject),
       updatedAt: new Date().toISOString(),
     });
   });
 
   app.get("/health", (_req, res) => res.send("ok"));
 
-  app.listen(port, () => {
+  return app.listen(port, () => {
     console.log(`API del dashboard escuchando en el puerto ${port}`);
   });
 }

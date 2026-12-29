@@ -517,15 +517,15 @@ const COTIZACION_USAGE =
   "... (una línea por partida)\n" +
   "--- (opcional, separa la nota al pie)\n" +
   "<nota>\n\n" +
-  "Para una fila de subtotal/total deja cant y precio unit vacíos: |Total Año 1||3594.60\n\n" +
+  "Para una fila de subtotal/total deja cant y precio unit vacíos: |Total Año 1||1500.00\n\n" +
   "Ejemplo:\n" +
   "/cotizacion 2\n" +
-  "Cotización interna — 20 equipos\n" +
-  "1|Licencia GAV Tracking 10 equipos, 1 año de manto|2798.37|2798.37\n" +
-  "10|Dispositivo extra (equipos 11–20), 1 año de manto|79.62|796.24\n" +
-  "|Total Año 1 (licencia + soporte)||3594.60\n" +
+  "Cotización de ejemplo\n" +
+  "1|Licencia de ejemplo|1000.00|1000.00\n" +
+  "10|Dispositivo de ejemplo|50.00|500.00\n" +
+  "|Total Año 1||1500.00\n" +
   "---\n" +
-  "Fuente: cotización de Grupo GAV a CDP Digital.\n\n" +
+  "Fuente: cotización del proveedor.\n\n" +
   "/cotizacion <número> borrar — elimina la cotización cargada.";
 
 bot.command("cotizacion", async (ctx) => {

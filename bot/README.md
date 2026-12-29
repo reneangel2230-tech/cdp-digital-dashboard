@@ -50,8 +50,8 @@ npm start
 - `/fecha <número> <inicio:YYYY-MM-DD> <objetivo:YYYY-MM-DD>` — solo
   administradores; carga las fechas que muestra `/cronograma` para un proyecto
 - `/cotizacion <número>` — solo administradores; carga un desglose de
-  cotización (título, partidas y nota) que se muestra en `/proyecto` y en la
-  tarjeta del dashboard. Envía el comando solo con el número para ver el
+  cotización (título, partidas y nota) que se muestra en `/proyecto`, nunca en
+  el dashboard. Envía el comando solo con el número para ver el
   formato de las líneas; `/cotizacion <número> borrar` la elimina
 
 El resto de comandos de administrador (`/nuevo`, `/nota`) aparecen en `/help`.
@@ -146,7 +146,8 @@ disponible (variable `PORT`, que Railway asigna automáticamente al activar
 
 - **`GET /api/dashboard`** — devuelve `{ metrics, projects, updatedAt }` con
   únicamente los proyectos de categoría `"cdp"` (los personales de `"playa"`
-  nunca se exponen por este endpoint).
+  nunca se exponen por este endpoint). Tampoco incluye las cotizaciones: la API
+  es pública y los precios solo se consultan en Telegram.
 - **`GET /health`** — chequeo simple de que el servidor está arriba.
 
 Para conectar el dashboard:
