@@ -1,51 +1,48 @@
 [
   {
+    "title": "Renovación de parque de impresión",
+    "client": "Barraza",
+    "category": "cdp",
+    "status": "won",
+    "badge": "Cerrado — Ganado",
+    "progress": 100,
+    "nextStep": "Implementación del nuevo parque de impresión (vigencia 2026-2030) completada, capacitación al cliente y envío de insumos de respaldo coordinados. Sin pendientes abiertos en la cuenta."
+  },
+  {
     "title": "Cambio de flota de impresión",
     "client": "Tzanetatos",
     "category": "cdp",
     "status": "active",
-    "badge": "Cotización recibida",
-    "progress": 60,
-    "nextStep": "Revisar la cotización ya recibida del proveedor y trasladarla al equipo comercial para preparar la propuesta formal al cliente."
+    "badge": "Cotización trasladada a comercial",
+    "progress": 75,
+    "nextStep": "La cotización del proveedor ya fue revisada y trasladada al equipo comercial, junto con brochures y fichas técnicas de los equipos; dar seguimiento a la propuesta formal que comercial presente al cliente."
   },
   {
     "title": "GavaTracking",
     "client": "Super Baru",
     "category": "cdp",
-    "status": "active",
-    "badge": "Cotización enviada",
-    "progress": 65,
-    "nextStep": "Confirmar que la cotización y el brochure, ya remitidos internamente, fueron entregados al cliente, y dar seguimiento a su respuesta.",
-    "quote": {
-      "title": "Cotización interna — 20 equipos",
-      "items": [
-        { "qty": "1", "desc": "Licencia GAV Tracking 10 equipos, 1 año de manto", "unit": "2798.37", "total": "2798.37" },
-        { "qty": "10", "desc": "Dispositivo extra (equipos 11–20), 1 año de manto", "unit": "79.62", "total": "796.24" },
-        { "qty": "", "desc": "Total Año 1 (licencia + soporte)", "unit": "", "total": "3594.60" },
-        { "qty": "2", "desc": "Manto adicional licencia 10 equipos (años 2–3)", "unit": "279.84/año", "total": "559.68" },
-        { "qty": "20", "desc": "Manto adicional dispositivo extra (años 2–3)", "unit": "7.97/año", "total": "191.23" },
-        { "qty": "", "desc": "Total 3 años (20 equipos)", "unit": "", "total": "4313.63" }
-      ],
-      "note": "Fuente: cotización de Grupo GAV a CDP Digital. Precios en USD; requiere certificación técnica del distribuidor."
-    }
+    "status": "won",
+    "badge": "Cerrado — Ganado",
+    "progress": 100,
+    "nextStep": "Negocio cerrado y ganado; coordinar con el cliente la implementación del servicio."
   },
   {
     "title": "Convenio Marco — Arrendamiento de Impresoras",
     "client": "Sector Público (Licitación)",
     "category": "cdp",
-    "status": "progress",
-    "badge": "En evaluación",
-    "progress": 85,
-    "nextStep": "Dar seguimiento al resultado de la evaluación/adjudicación de la licitación."
+    "status": "won",
+    "badge": "Cerrado — Ganado",
+    "progress": 88,
+    "nextStep": "Licitación adjudicada a CDP Digital; definir los siguientes pasos de implementación (inicio de contrato, entrega e instalación de equipos)."
   },
   {
     "title": "Migración de sistema de impresión a nuevo servidor",
     "client": "EPA",
     "category": "cdp",
-    "status": "progress",
-    "badge": "Coordinando responsable",
-    "progress": 55,
-    "nextStep": "Confirmar internamente el equipo responsable de ejecutar la migración del sistema de impresión al nuevo servidor, tras una reunión reciente de coordinación con el cliente."
+    "status": "active",
+    "badge": "Migración coordinada",
+    "progress": 90,
+    "nextStep": "Migración al nuevo servidor coordinada y confirmada con el equipo técnico responsable. Sin pendientes abiertos actualmente en la cuenta."
   },
   {
     "title": "Suministro de equipos (licitación ganada)",
@@ -61,18 +58,18 @@
     "client": "Sector Público (CSS, Órgano Judicial, Contraloría, Ministerio de Gobierno y Justicia)",
     "category": "cdp",
     "status": "progress",
-    "badge": "Recopilando información",
+    "badge": "En espera de respuesta interna",
     "progress": 15,
-    "nextStep": "Recopilar por entidad el proveedor actual, equipos contratados y vencimiento de arrendamientos, para preparar un nuevo pliego."
+    "nextStep": "El levantamiento de información por entidad (proveedor actual, equipos y vencimiento de arrendamientos) fue delegado internamente; se envió un seguimiento solicitando confirmación de avance, en espera de respuesta."
   },
   {
-    "title": "Nueva oportunidad — Suministros de impresión",
+    "title": "Suministros de impresión",
     "client": "Novartis",
     "category": "cdp",
     "status": "won",
     "badge": "Cerrado — Ganado",
     "progress": 95,
-    "nextStep": "Identificar los artículos y el proveedor correspondiente para preparar la cotización."
+    "nextStep": "Oportunidad cerrada y ganada; próximo paso por definir."
   },
   {
     "title": "Hotel",
